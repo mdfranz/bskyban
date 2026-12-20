@@ -1,6 +1,6 @@
 # 3rd Party Dependencies
 
-This document lists and classifies the 3rd party dependencies used in the `bskyban` project (see `go.mod`). Everything else is the Go standard library: Bluesky is reached with `net/http` and `encoding/json` against the AT Protocol XRPC endpoints, with no Bluesky SDK. The Go toolchain is 1.26+.
+This document lists and classifies the 3rd party dependencies used in the `bskyban` project (see `go.mod`). Everything else is the Go standard library: Bluesky is reached with `net/http` and `encoding/json` against the AT Protocol XRPC endpoints, with no Bluesky SDK. The Go toolchain is 1.27+.
 
 ## Terminal UI (The Charm Stack)
 
@@ -31,7 +31,7 @@ Pulled in underneath the packages above; this repo does not import them.
 *   **[github.com/muesli/ansi](https://github.com/muesli/ansi)**, **[github.com/charmbracelet/x/cellbuf](https://github.com/charmbracelet/x)**, **[github.com/xo/terminfo](https://github.com/xo/terminfo)**: ANSI-aware string handling and the terminal cell buffer used by the renderer.
 *   **[github.com/muesli/cancelreader](https://github.com/muesli/cancelreader)**, **[github.com/mattn/go-localereader](https://github.com/mattn/go-localereader)**, **[github.com/erikgeiser/coninput](https://github.com/erikgeiser/coninput)**, **[github.com/mattn/go-isatty](https://github.com/mattn/go-isatty)**: cancellable terminal input and TTY detection.
 *   **[github.com/atotto/clipboard](https://github.com/atotto/clipboard)**, **[github.com/aymanbagabas/go-osc52](https://github.com/aymanbagabas/go-osc52)**: clipboard support used by the `textinput` component.
-*   **[go.opentelemetry.io/proto/otlp](https://pkg.go.dev/go.opentelemetry.io/proto/otlp)**, **[google.golang.org/grpc](https://pkg.go.dev/google.golang.org/grpc)**, **[google.golang.org/protobuf](https://pkg.go.dev/google.golang.org/protobuf)**, **[golang.org/x/net](https://pkg.go.dev/golang.org/x/net)**, **[github.com/cenkalti/backoff/v5](https://github.com/cenkalti/backoff)**, **[github.com/go-logr/logr](https://github.com/go-logr/logr)**, **[github.com/google/uuid](https://github.com/google/uuid)**: transitive dependencies pulled in by `otlptracehttp` and the OTel SDK.
+*   **[go.opentelemetry.io/proto/otlp](https://pkg.go.dev/go.opentelemetry.io/proto/otlp)**, **[google.golang.org/grpc](https://pkg.go.dev/google.golang.org/grpc)**, **[google.golang.org/protobuf](https://pkg.go.dev/google.golang.org/protobuf)**, **[golang.org/x/net](https://pkg.go.dev/golang.org/x/net)**, **[github.com/cenkalti/backoff/v7](https://github.com/cenkalti/backoff)**, **[github.com/go-logr/logr](https://github.com/go-logr/logr)**, **[github.com/google/uuid](https://github.com/google/uuid)**: transitive dependencies pulled in by `otlptracehttp` and the OTel SDK.
 *   **[golang.org/x/sys](https://pkg.go.dev/golang.org/x/sys)**, **[golang.org/x/text](https://pkg.go.dev/golang.org/x/text)**: OS primitives and text tables for the packages above.
 
 ## Not dependencies
