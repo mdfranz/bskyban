@@ -44,7 +44,7 @@ While working:
 
 ## Environment
 
-- Go version is set by `go.mod` (currently **1.26.11**); don't lower it or add a `toolchain` line.
+- Go version is set by `go.mod` (currently **1.27.5**); don't lower it or add a `toolchain` line.
 - Use the Makefile targets: `make build`, `make test`, `make vet`, `make fmt`, `make tidy`.
 - Dependency bumps are their own PR (as with Dependabot / `chore/update-go-deps`), never folded into
   a feature or fix. `go.mod` and `go.sum` must stay tidy.
